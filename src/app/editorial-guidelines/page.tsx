@@ -1,12 +1,13 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { BookOpen, CheckCircle, Users, Star, Shield, RefreshCw } from "lucide-react";
+import { absoluteUrl } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Editorial Guidelines — D4 Digit Content Standards 2026",
   description:
     "D4 Digit's Editorial Guidelines outline our standards for content accuracy, expert review, transparency, and EEAT compliance. Learn how we ensure quality across all tools and articles.",
-  alternates: { canonical: "https://d4digit.com/editorial-guidelines" },
+  alternates: { canonical: absoluteUrl("/editorial-guidelines") },
   robots: { index: true, follow: true },
 };
 

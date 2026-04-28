@@ -1,12 +1,13 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Globe, Users, Award } from "lucide-react";
+import { absoluteUrl, SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Meet the D4 Digit Team — Authors & Digital Tools Experts 2026",
   description: "Meet the expert team behind D4 Digit — SEO professionals, developers, designers, and content strategists building the best free digital tools platform.",
-  alternates: { canonical: "https://d4digit.com/authors" },
-  openGraph: { title: "Meet the D4 Digit Team — Authors & Digital Tools Experts 2026", description: "Meet the expert team behind D4 Digit's free digital tools platform.", url: "https://d4digit.com/authors" },
+  alternates: { canonical: absoluteUrl("/authors") },
+  openGraph: { title: "Meet the D4 Digit Team — Authors & Digital Tools Experts 2026", description: "Meet the expert team behind D4 Digit's free digital tools platform.", url: absoluteUrl("/authors") },
 };
 
 const team = [
@@ -18,7 +19,7 @@ const team = [
   { name: "Lena Fischer", role: "Data & Analytics Engineer", bio: "Lena ensures all D4 Digit tools produce accurate, reliable results. With a background in data science and software engineering, she rigorously tests every tool's output against industry benchmarks.", expertise: ["Data Engineering","QA Testing","Python","Statistics"], twitter: null, linkedin: "https://linkedin.com/in/lenafischer", website: null, articles: 4, avatar: "LF", avatarGradient: "linear-gradient(135deg, #06b6d4, #6366f1)" },
 ];
 
-const teamSchema = { "@context": "https://schema.org", "@type": "ItemList", name: "D4 Digit Team", itemListElement: team.map((m, i) => ({ "@type": "ListItem", position: i + 1, item: { "@type": "Person", name: m.name, jobTitle: m.role, description: m.bio, worksFor: { "@type": "Organization", name: "D4 Digit", url: "https://d4digit.com" } } })) };
+const teamSchema = { "@context": "https://schema.org", "@type": "ItemList", name: "D4 Digit Team", itemListElement: team.map((m, i) => ({ "@type": "ListItem", position: i + 1, item: { "@type": "Person", name: m.name, jobTitle: m.role, description: m.bio, worksFor: { "@type": "Organization", name: "D4 Digit", url: SITE_URL } } })) };
 
 export default function AuthorsPage() {
   return (

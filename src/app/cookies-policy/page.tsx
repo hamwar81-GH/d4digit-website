@@ -1,12 +1,13 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Cookie } from "lucide-react";
+import { absoluteUrl } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Cookies Policy — D4 Digit Digital Tools Platform",
   description:
     "Learn about the cookies D4 Digit uses on its free digital tools platform, why we use them, and how you can manage your cookie preferences. Updated January 2026.",
-  alternates: { canonical: "https://d4digit.com/cookies-policy" },
+  alternates: { canonical: absoluteUrl("/cookies-policy") },
   robots: { index: true, follow: true },
 };
 

@@ -23,10 +23,6 @@ export function Navbar() {
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
-  useEffect(() => {
-    setMenuOpen(false);
-  }, [pathname]);
-
   return (
     <header
       style={{
@@ -177,6 +173,7 @@ export function Navbar() {
               <li key={link.href}>
                 <Link
                   href={link.href}
+                  onClick={() => setMenuOpen(false)}
                   style={{
                     display: "block",
                     padding: "12px 16px",

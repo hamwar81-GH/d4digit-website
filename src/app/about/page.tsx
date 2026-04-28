@@ -1,16 +1,17 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { Zap, Users, Target, Heart, Mail, MapPin, Phone, Star, Shield, Globe } from "lucide-react";
+import { Zap, Users, Mail, MapPin, Phone, Star, Shield, Globe } from "lucide-react";
+import { absoluteUrl } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "About D4 Digit — Our Story, Mission & Team 2026",
   description:
     "Learn about D4 Digit — who we are, our mission to provide the best free digital tools online, and the team behind the platform. Trusted by 100K+ users in 2026.",
-  alternates: { canonical: "https://d4digit.com/about" },
+  alternates: { canonical: absoluteUrl("/about") },
   openGraph: {
     title: "About D4 Digit — Our Story, Mission & Team 2026",
     description: "Learn about D4 Digit — who we are, our mission to provide the best free digital tools online.",
-    url: "https://d4digit.com/about",
+    url: absoluteUrl("/about"),
   },
 };
 

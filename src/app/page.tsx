@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Zap, Search, FileText, Image, Code, BarChart3, ArrowRight, Star, Users, Globe, Shield, ChevronRight, Sparkles, Clock, CheckCircle, TrendingUp, Layers } from "lucide-react";
+import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "D4 Digit — Best Free Digital Tools Online 2026",
   description: "D4 Digit offers 50+ free digital tools for SEO, text, images, coding, and productivity. Trusted by 100K+ users. No login required — start for free in 2026.",
-  alternates: { canonical: "https://d4digit.com" },
+  alternates: { canonical: SITE_URL },
 };
 
 const toolCategories = [
@@ -141,7 +142,7 @@ export default function HomePage() {
         <div className="container" style={{ maxWidth:"800px" }}>
           <div style={{ textAlign:"center", marginBottom:"64px" }}>
             <h2 id="faq-heading" style={{ fontSize:"clamp(2rem,4vw,2.8rem)", marginBottom:"16px" }}>Frequently Asked <span className="gradient-text">Questions</span></h2>
-            <p style={{ color:"var(--text-secondary)", fontSize:"1.05rem" }}>Everything you need to know about D4 Digit's free digital tools platform.</p>
+            <p style={{ color:"var(--text-secondary)", fontSize:"1.05rem" }}>Everything you need to know about D4 Digit&apos;s free digital tools platform.</p>
           </div>
           <div style={{ display:"flex", flexDirection:"column", gap:"16px" }}>
             {faqs.map(({ q, a }) => (
@@ -161,7 +162,7 @@ export default function HomePage() {
             <div style={{ position:"absolute", top:0, left:0, right:0, bottom:0, background:"radial-gradient(ellipse at 50% 0%, rgba(99,102,241,0.1) 0%, transparent 70%)", pointerEvents:"none" }} />
             <div className="badge" style={{ marginBottom:"24px", display:"inline-flex" }}><Sparkles size={12} />100% Free — Always</div>
             <h2 style={{ fontSize:"clamp(1.8rem,4vw,2.8rem)", marginBottom:"20px" }}>Ready to Boost Your <span className="gradient-text">Digital Productivity</span>?</h2>
-            <p style={{ color:"var(--text-secondary)", fontSize:"1.1rem", marginBottom:"40px", maxWidth:"520px", margin:"0 auto 40px" }}>Join 100,000+ users who save hours every week using D4 Digit's free digital tools. Start now — no sign-up required.</p>
+            <p style={{ color:"var(--text-secondary)", fontSize:"1.1rem", marginBottom:"40px", maxWidth:"520px", margin:"0 auto 40px" }}>Join 100,000+ users who save hours every week using D4 Digit&apos;s free digital tools. Start now — no sign-up required.</p>
             <Link href="/tools" className="btn-accent" style={{ fontSize:"1.05rem", padding:"15px 36px" }}><Zap size={18} />Start Using Free Tools</Link>
           </div>
         </div>

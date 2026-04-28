@@ -4,10 +4,7 @@ import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import { BackToTop } from "@/components/BackToTop";
 import { SchemaMarkup } from "@/components/SchemaMarkup";
-
-const SITE_URL = "https://d4digit.com";
-const SITE_NAME = "D4 Digit";
-const SITE_DESCRIPTION = "D4 Digit offers 50+ free digital tools for SEO, text, images, coding, and productivity. The best online digital tools platform trusted by 100K+ users in 2026.";
+import { absoluteUrl, SITE_DESCRIPTION, SITE_NAME, SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -28,7 +25,7 @@ export const metadata: Metadata = {
     siteName: SITE_NAME,
     title: "D4 Digit — Best Free Digital Tools Online 2026",
     description: SITE_DESCRIPTION,
-    images: [{ url: `${SITE_URL}/og-image.png`, width: 1200, height: 630, alt: "D4 Digit — Free Digital Tools Platform" }],
+    images: [{ url: absoluteUrl("/og-image.png"), width: 1200, height: 630, alt: "D4 Digit — Free Digital Tools Platform" }],
   },
   twitter: {
     card: "summary_large_image",
@@ -36,7 +33,7 @@ export const metadata: Metadata = {
     creator: "@d4digit",
     title: "D4 Digit — Best Free Digital Tools Online 2026",
     description: SITE_DESCRIPTION,
-    images: [`${SITE_URL}/og-image.png`],
+    images: [absoluteUrl("/og-image.png")],
   },
   alternates: { canonical: SITE_URL },
   icons: {

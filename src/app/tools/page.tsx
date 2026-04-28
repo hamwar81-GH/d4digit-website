@@ -4,16 +4,17 @@ import {
   Search, FileText, Image, Code, BarChart3, Zap,
   ArrowRight, ExternalLink, Star,
 } from "lucide-react";
+import { absoluteUrl } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "50+ Best Free Digital Tools Online 2026",
   description:
     "Browse all 50+ free digital tools on D4 Digit — SEO analyzers, text tools, image converters, coding formatters, productivity tools. No login, 100% free forever.",
-  alternates: { canonical: "https://d4digit.com/tools" },
+  alternates: { canonical: absoluteUrl("/tools") },
   openGraph: {
     title: "50+ Best Free Digital Tools Online 2026 | D4 Digit",
     description: "Browse all 50+ free digital tools — SEO, text, image, coding, converters, productivity. No login required.",
-    url: "https://d4digit.com/tools",
+    url: absoluteUrl("/tools"),
   },
 };
 

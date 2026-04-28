@@ -1,16 +1,17 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { BookOpen, Clock, ArrowRight, Tag, Zap } from "lucide-react";
+import { BookOpen, Clock, ArrowRight, Zap } from "lucide-react";
+import { absoluteUrl, SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Blog — Digital Tools Tips, Guides & SEO Tutorials 2026",
   description:
     "Read expert guides, tutorials, and tips on digital tools, SEO, web development, and productivity on the D4 Digit blog. Updated weekly in 2026.",
-  alternates: { canonical: "https://d4digit.com/blog" },
+  alternates: { canonical: absoluteUrl("/blog") },
   openGraph: {
     title: "Blog — Digital Tools Tips, Guides & SEO Tutorials 2026 | D4 Digit",
     description: "Expert guides and tutorials on digital tools, SEO, web development, and productivity.",
-    url: "https://d4digit.com/blog",
+    url: absoluteUrl("/blog"),
   },
 };
 
@@ -93,18 +94,18 @@ const blogSchema = {
   "@context": "https://schema.org",
   "@type": "Blog",
   name: "D4 Digit Blog",
-  url: "https://d4digit.com/blog",
+  url: absoluteUrl("/blog"),
   description: "Expert guides, tutorials, and tips on digital tools, SEO, and web productivity.",
   publisher: {
     "@type": "Organization",
     name: "D4 Digit",
-    url: "https://d4digit.com",
+    url: SITE_URL,
   },
   blogPost: posts.map((p) => ({
     "@type": "BlogPosting",
     headline: p.title,
     description: p.excerpt,
-    url: `https://d4digit.com/blog/${p.slug}`,
+    url: absoluteUrl(`/blog/${p.slug}`),
     datePublished: p.date,
     author: { "@type": "Person", name: p.author },
   })),

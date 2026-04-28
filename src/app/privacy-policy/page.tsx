@@ -1,12 +1,13 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Shield } from "lucide-react";
+import { absoluteUrl } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Privacy Policy — D4 Digit Digital Tools Platform",
   description:
     "Read D4 Digit's Privacy Policy to understand how we collect, use, and protect your data when using our free digital tools platform. Last updated January 2026.",
-  alternates: { canonical: "https://d4digit.com/privacy-policy" },
+  alternates: { canonical: absoluteUrl("/privacy-policy") },
   robots: { index: true, follow: true },
 };
 
@@ -93,7 +94,7 @@ We encourage you to review this policy periodically. Continued use of D4 Digit a
     content: `If you have any questions, concerns, or requests regarding this Privacy Policy or our data practices, please contact us:
 
 **Email:** privacy@d4digit.com  
-**Contact Form:** https://d4digit.com/contact  
+**Contact Form:** ${absoluteUrl("/contact")}
 **Address:** 123 Digital Ave, San Francisco, CA 94102, USA
 
 We take privacy seriously and are committed to resolving any concerns promptly and transparently.`,

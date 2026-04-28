@@ -1,12 +1,13 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Map, Search, FileText, Image, Code, BarChart3, Zap, BookOpen, Users } from "lucide-react";
+import { absoluteUrl } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Sitemap — All Pages on D4 Digit Digital Tools Platform",
   description:
     "Browse the complete HTML sitemap of D4 Digit. Find all free digital tools, blog posts, and pages organized by category for easy navigation.",
-  alternates: { canonical: "https://d4digit.com/sitemap" },
+  alternates: { canonical: absoluteUrl("/sitemap") },
   robots: { index: true, follow: true },
 };
 
@@ -19,6 +20,7 @@ const siteMap = [
       { href: "/", label: "Home", desc: "D4 Digit homepage — free digital tools platform" },
       { href: "/tools", label: "All Tools", desc: "Browse all 50+ free digital tools" },
       { href: "/blog", label: "Blog", desc: "Digital tools tips, guides & SEO tutorials" },
+      { href: "/templates", label: "Templates", desc: "Ready-to-use digital templates" },
       { href: "/about", label: "About Us", desc: "Our story, mission, and team" },
       { href: "/contact", label: "Contact Us", desc: "Get in touch with the D4 Digit team" },
       { href: "/authors", label: "Authors & Team", desc: "Meet the experts behind D4 Digit" },

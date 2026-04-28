@@ -1,7 +1,7 @@
 # D4 Digit — Free Digital Tools Platform
 
 > The best free digital tools platform online — 50+ tools for SEO, text, image, coding, and productivity.  
-> Built with Next.js 16, TypeScript, and Tailwind CSS. Deployed on Vercel. Domain: **d4digit.com**
+> Built with Next.js 16, TypeScript, and Tailwind CSS. Deployed on Vercel. Domain: **www.d4digit.com**
 
 ---
 
@@ -88,7 +88,7 @@ All design tokens are CSS custom properties defined in `globals.css`.
 
 | Feature | Implementation |
 |---------|---------------|
-| Canonical URLs | `https://d4digit.com` enforced in layout + next.config.ts |
+| Canonical URLs | `https://www.d4digit.com` enforced in layout + next.config.ts |
 | XML Sitemap | Auto-generated at `/sitemap.xml` via `src/app/sitemap.ts` |
 | robots.txt | Auto-generated at `/robots.txt` via `src/app/robots.ts` |
 | Meta Tags | Unique title, description, OG, Twitter on every page |
@@ -109,7 +109,7 @@ All design tokens are CSS custom properties defined in `globals.css`.
 3. Import your GitHub repository
 4. Framework: **Next.js** (auto-detected)
 5. Click **Deploy**
-6. Add your custom domain `d4digit.com` in Project Settings → Domains
+6. Add your custom domain `www.d4digit.com` in Project Settings → Domains
 
 ### Option B — Vercel CLI
 ```bash
@@ -120,7 +120,7 @@ vercel --prod
 
 ---
 
-## 🌐 Domain Setup (d4digit.com)
+## 🌐 Domain Setup (www.d4digit.com)
 
 After deploying to Vercel:
 
@@ -133,13 +133,13 @@ After deploying to Vercel:
    ```
 4. SSL is automatic via Vercel
 
-Note: `www.d4digit.com` automatically redirects to `d4digit.com` (configured in `next.config.ts`).
+Note: `d4digit.com` automatically redirects to `www.d4digit.com` (configured in `next.config.ts`).
 
 ---
 
 ## 📋 Post-Deployment SEO Checklist
 
-- [ ] Submit sitemap to Google Search Console: `https://d4digit.com/sitemap.xml`
+- [ ] Submit sitemap to Google Search Console: `https://www.d4digit.com/sitemap.xml`
 - [ ] Verify domain in Google Search Console
 - [ ] Update `google` verification code in `layout.tsx` metadata
 - [ ] Replace `og-image.png` with actual designed OG image

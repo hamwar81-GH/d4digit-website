@@ -1,12 +1,13 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { FileText } from "lucide-react";
+import { absoluteUrl } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Terms of Use — D4 Digit Digital Tools Platform",
   description:
     "Read D4 Digit's Terms of Use governing your access to and use of our free digital tools platform. Last updated January 2026.",
-  alternates: { canonical: "https://d4digit.com/terms-of-use" },
+  alternates: { canonical: absoluteUrl("/terms-of-use") },
   robots: { index: true, follow: true },
 };
 
@@ -95,7 +96,7 @@ Any disputes arising under these Terms shall be resolved through binding arbitra
 
 Email: legal@d4digit.com  
 Address: 123 Digital Ave, San Francisco, CA 94102, USA  
-Contact Form: https://d4digit.com/contact`,
+Contact Form: ${absoluteUrl("/contact")}`,
   },
 ];
 

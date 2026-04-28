@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ChevronRight, Clock, Calendar, ArrowLeft, Tag, Share2 } from "lucide-react";
+import { absoluteUrl, SITE_URL } from "@/lib/site";
 
 const blogPosts: Record<string, {
   title: string;
@@ -128,12 +129,12 @@ export async function generateMetadata({
     title: post.title,
     description: post.description,
     authors: [{ name: post.author }],
-    alternates: { canonical: `https://d4digit.com/blog/${slug}` },
+    alternates: { canonical: absoluteUrl(`/blog/${slug}`) },
     openGraph: {
       type: "article",
       title: post.title,
       description: post.description,
-      url: `https://d4digit.com/blog/${slug}`,
+      url: absoluteUrl(`/blog/${slug}`),
       publishedTime: post.date,
       authors: [post.author],
       tags: post.tags,
@@ -180,16 +181,16 @@ export default async function BlogPostPage({
       "@type": "Person",
       name: post.author,
       jobTitle: post.authorRole,
-      worksFor: { "@type": "Organization", name: "D4 Digit", url: "https://d4digit.com" },
+      worksFor: { "@type": "Organization", name: "D4 Digit", url: SITE_URL },
     },
     publisher: {
       "@type": "Organization",
       name: "D4 Digit",
-      url: "https://d4digit.com",
-      logo: { "@type": "ImageObject", url: "https://d4digit.com/logo.png" },
+      url: SITE_URL,
+      logo: { "@type": "ImageObject", url: absoluteUrl("/logo.png") },
     },
-    mainEntityOfPage: { "@type": "WebPage", "@id": `https://d4digit.com/blog/${slug}` },
-    url: `https://d4digit.com/blog/${slug}`,
+    mainEntityOfPage: { "@type": "WebPage", "@id": absoluteUrl(`/blog/${slug}`) },
+    url: absoluteUrl(`/blog/${slug}`),
   };
 
   return (

@@ -1,13 +1,15 @@
+import { absoluteUrl, SITE_URL } from "@/lib/site";
+
 export function SchemaMarkup() {
   const organizationSchema = {
     "@context": "https://schema.org",
     "@type": "Organization",
-    "@id": "https://d4digit.com/#organization",
+    "@id": `${SITE_URL}/#organization`,
     name: "D4 Digit",
-    url: "https://d4digit.com",
+    url: SITE_URL,
     logo: {
       "@type": "ImageObject",
-      url: "https://d4digit.com/logo.png",
+      url: absoluteUrl("/logo.png"),
       width: 200,
       height: 60,
     },
@@ -39,17 +41,17 @@ export function SchemaMarkup() {
   const websiteSchema = {
     "@context": "https://schema.org",
     "@type": "WebSite",
-    "@id": "https://d4digit.com/#website",
+    "@id": `${SITE_URL}/#website`,
     name: "D4 Digit",
-    url: "https://d4digit.com",
+    url: SITE_URL,
     description:
       "Best free digital tools online — SEO, text, image, coding & productivity tools in 2026.",
-    publisher: { "@id": "https://d4digit.com/#organization" },
+    publisher: { "@id": `${SITE_URL}/#organization` },
     potentialAction: {
       "@type": "SearchAction",
       target: {
         "@type": "EntryPoint",
-        urlTemplate: "https://d4digit.com/tools?search={search_term_string}",
+        urlTemplate: `${absoluteUrl("/tools")}?search={search_term_string}`,
       },
       "query-input": "required name=search_term_string",
     },
@@ -68,13 +70,13 @@ export function SchemaMarkup() {
       "Terms of Use",
     ],
     url: [
-      "https://d4digit.com/",
-      "https://d4digit.com/tools",
-      "https://d4digit.com/about",
-      "https://d4digit.com/blog",
-      "https://d4digit.com/contact",
-      "https://d4digit.com/privacy-policy",
-      "https://d4digit.com/terms-of-use",
+      absoluteUrl("/"),
+      absoluteUrl("/tools"),
+      absoluteUrl("/about"),
+      absoluteUrl("/blog"),
+      absoluteUrl("/contact"),
+      absoluteUrl("/privacy-policy"),
+      absoluteUrl("/terms-of-use"),
     ],
   };
 

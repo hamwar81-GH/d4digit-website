@@ -68,5 +68,5 @@
   <text x="520" y="520" font-family="sans-serif" font-size="20" font-weight="700" fill="url(#accent)" text-anchor="middle">4.9★</text>
   <text x="520" y="542" font-family="sans-serif" font-size="13" fill="#5a5a72" text-anchor="middle">Rating</text>
   <!-- URL -->
-  <text x="1120" y="580" font-family="sans-serif" font-size="18" fill="#5a5a72" text-anchor="end">d4digit.com</text>
+  <text x="1120" y="580" font-family="sans-serif" font-size="18" fill="#5a5a72" text-anchor="end">www.d4digit.com</text>
 </svg>

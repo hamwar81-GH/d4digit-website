@@ -34,13 +34,19 @@ const nextConfig: NextConfig = {
     ];
   },
 
-  // Canonical redirect: always use non-www https
+  // Canonical redirect: always use the production www host.
   async redirects() {
     return [
       {
         source: "/:path*",
-        has: [{ type: "host", value: "www.d4digit.com" }],
-        destination: "https://d4digit.com/:path*",
+        has: [{ type: "host", value: "d4digit.com" }],
+        destination: "https://www.d4digit.com/:path*",
+        permanent: true,
+      },
+      {
+        source: "/:path*",
+        has: [{ type: "host", value: "d4digit-website.vercel.app" }],
+        destination: "https://www.d4digit.com/:path*",
         permanent: true,
       },
     ];

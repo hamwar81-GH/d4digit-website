@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowLeft, Zap, Shield, Clock, Star, ChevronRight } from "lucide-react";
+import { absoluteUrl, SITE_URL } from "@/lib/site";
 
 // Tool metadata database
 const toolsData: Record<string, {
@@ -132,11 +133,11 @@ export async function generateMetadata({
   return {
     title: `${tool.title} — Free Online 2026`,
     description: tool.description,
-    alternates: { canonical: `https://d4digit.com/tools/${slug}` },
+    alternates: { canonical: absoluteUrl(`/tools/${slug}`) },
     openGraph: {
       title: `${tool.title} — Free Online 2026 | D4 Digit`,
       description: tool.description,
-      url: `https://d4digit.com/tools/${slug}`,
+      url: absoluteUrl(`/tools/${slug}`),
     },
   };
 }
@@ -172,8 +173,8 @@ export default async function ToolPage({
     operatingSystem: "Web Browser",
     offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
     description: tool.description,
-    url: `https://d4digit.com/tools/${slug}`,
-    creator: { "@type": "Organization", name: "D4 Digit", url: "https://d4digit.com" },
+    url: absoluteUrl(`/tools/${slug}`),
+    creator: { "@type": "Organization", name: "D4 Digit", url: SITE_URL },
     aggregateRating: { "@type": "AggregateRating", ratingValue: "4.9", reviewCount: "1204" },
   };
 
